@@ -1,16 +1,57 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# SHOPORA – E-Commerce Storefront
 
-Currently, two official plugins are available:
+SHOPORA is a responsive e-commerce storefront built using React. It allows users to browse products, search and filter items, view product details, and manage their shopping cart.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- Product listing using Fake Store API
+- Product details page
+- Search products by title
+- Filter products by category
+- Sort products by price
+- Add products to cart
+- Increase and decrease product quantity
+- Remove products from cart
+- Automatic cart total calculation
+- Cart data saved using Local Storage
+- Responsive design
+- Loading and error states
+- 404 page
 
-## React Compiler
+## Tech Stack
+- React
+- JavaScript
+- CSS
+- React Router
+- Context API
+- Fake Store API
+- Vite
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## API
+https://fakestoreapi.com
 
-## Expanding the ESLint configuration
+## Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository:
+   `git clone https://github.com/Kaviya-murugan2007/SHOPORA.git`
+
+2. Open the project folder:
+   `cd SHOPORA`
+
+3. Install dependencies:
+   `npm install`
+
+4. Start the development server:
+   `npm run dev`
+
+## Run Build
+`npm run build`
+
+## GitHub Repository
+https://github.com/Kaviya-murugan2007/SHOPORA
+
+## Live Demo
+Will be added after deployment.
+
+## AI Disclosure
+AI assistance was used for learning, development guidance, and debugging. The project was reviewed and tested during development.
